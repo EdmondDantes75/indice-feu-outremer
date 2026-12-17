@@ -1,6 +1,7 @@
 {
 "chemins": [
 "/",
+"/incendie-aigues-mortes/",
 "/incendie-aix-en-provence/",
 "/incendie-ales/",
 "/incendie-allauch/",
@@ -284,6 +285,7 @@
 "/incendie-laon/",
 "/incendie-lavelanet/",
 "/incendie-le-cannet/",
+"/incendie-le-grau-du-roi/",
 "/incendie-le-mene/",
 "/incendie-le-puy-sainte-reparade/",
 "/incendie-le-relecq-kerhuon/",
@@ -291,6 +293,7 @@
 "/incendie-le-teil/",
 "/incendie-le-val-d-hazey/",
 "/incendie-les-andelys/",
+"/incendie-les-angles/",
 "/incendie-les-pennes-mirabeau/",
 "/incendie-lesneven/",
 "/incendie-levens/",
